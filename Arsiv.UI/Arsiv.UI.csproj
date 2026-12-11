@@ -8,4 +8,9 @@
     <ImplicitUsings>enable</ImplicitUsings>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Arsiv.Business\Arsiv.Business.csproj" />
+    <ProjectReference Include="..\Arsiv.Entities\Arsiv.Entities.csproj" />
+  </ItemGroup>
+
 </Project>

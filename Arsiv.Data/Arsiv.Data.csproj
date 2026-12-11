@@ -6,4 +6,8 @@
     <Nullable>enable</Nullable>
   </PropertyGroup>
 
+  <ItemGroup>
+    <ProjectReference Include="..\Arsiv.Entities\Arsiv.Entities.csproj" />
+  </ItemGroup>
+
 </Project>

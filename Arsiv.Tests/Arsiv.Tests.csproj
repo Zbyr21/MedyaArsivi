@@ -15,6 +15,12 @@
   </ItemGroup>
 
   <ItemGroup>
+    <ProjectReference Include="..\Arsiv.Business\Arsiv.Business.csproj" />
+    <ProjectReference Include="..\Arsiv.Data\Arsiv.Data.csproj" />
+    <ProjectReference Include="..\Arsiv.Entities\Arsiv.Entities.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
     <Using Include="Xunit" />
   </ItemGroup>
 
