@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="Arsiv.Business/Arsiv.Business.csproj" />
+  <Project Path="Arsiv.Data/Arsiv.Data.csproj" />
+  <Project Path="Arsiv.Entities/Arsiv.Entities.csproj" />
+  <Project Path="Arsiv.Tests/Arsiv.Tests.csproj" />
+  <Project Path="Arsiv.UI/Arsiv.UI.csproj" />
+</Solution>
